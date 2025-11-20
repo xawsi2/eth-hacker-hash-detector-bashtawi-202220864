@@ -1,0 +1,27 @@
+Project Title: Hash Type Detector & MD5 Generator
+Student Name: Aws Hussein Salem
+Student ID: 202220864
+University: Irbid National University
+Course: Cybersecurity Field Training
+Semester: Fall 2025
+
+Repository Link:
+https://github.com/xawsi2/eth-hacker-hash-detector-bashtawi-202220864
+
+Files Included:
+- hash_task1.py
+- README.md
+- LICENSE
+- SUBMISSION.txt
+- docs/Hash_Detector_Report_Professional.pdf
+- screenshots/
+
+Description:
+This project is a command-line based Python tool developed on Kali Linux. 
+It detects the type of a given hash based on hexadecimal validation and length, 
+and can generate MD5 hashes from plaintext. The project was created as part 
+of the Cybersecurity Field Training requirements.
+
+Notes:
+All work was completed individually, and all code and documentation included 
+in this repository were produced for academic purposes only.
